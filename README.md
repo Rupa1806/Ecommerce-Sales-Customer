@@ -163,7 +163,7 @@ SQLite support is included with Python. Install the dependencies using the inclu
 
 ## Author
 
-**[Your Name]**
+Ravada Rupalatha
 
 ---
 
